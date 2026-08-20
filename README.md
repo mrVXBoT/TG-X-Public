@@ -24,16 +24,31 @@ TG-X is a professional desktop application (Windows / Linux) that unifies everyt
 
 ## 🖼️ Screenshots
 
-<!-- Add your screenshots here:
-![Main Window](screenshots/main.png)
-![Accounts Panel](screenshots/accounts.png)
--->
+![Main Window](screenshots/shot-01.png)
+![Accounts](screenshots/shot-02.png)
+![Checker](screenshots/shot-03.png)
+![Warming](screenshots/shot-04.png)
+![Messaging](screenshots/shot-05.png)
+![Scraper](screenshots/shot-06.png)
+![Tools](screenshots/shot-07.png)
+![Converter](screenshots/shot-08.png)
+
+<p align="center">
+  <img src="screenshots/shot-09.png" width="49%"/>
+  <img src="screenshots/shot-10.png" width="49%"/>
+  <img src="screenshots/shot-11.png" width="49%"/>
+  <img src="screenshots/shot-12.png" width="49%"/>
+  <img src="screenshots/shot-13.png" width="49%"/>
+  <img src="screenshots/shot-14.png" width="49%"/>
+  <img src="screenshots/shot-15.png" width="49%"/>
+  <img src="screenshots/shot-16.png" width="49%"/>
+</p>
 
 ---
 
 ## 📦 Download & Install
 
-Get the latest build from the [Releases](https://github.com/YOUR-USERNAME/TG-X-Public/releases) page:
+Get the latest build from the [Releases](https://github.com/mrVXBoT/TG-X-Public/releases) page:
 
 - **Windows:** download `TG-X-Setup-vX.X.X.exe` and run it — done.
 - **Linux:** download `TG-X-Linux-vX.X.X.tar.gz`, then:
