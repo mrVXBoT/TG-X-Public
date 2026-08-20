@@ -1,5 +1,9 @@
 # TG-X — Telegram Automation Platform
 
+<p align="center">
+  <img src="tgx_logo.png" width="160"/>
+</p>
+
 **The all-in-one desktop platform for Telegram accounts, sessions, and marketing.**
 
 TG-X is a professional desktop application (Windows / Linux) that unifies everything you need to work with Telegram accounts: session management, checking, warming, scraping, mass messaging, and much more — in one fast, dark-themed interface.
