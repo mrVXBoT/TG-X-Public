@@ -1,0 +1,9 @@
+# Binary distribution files (installers go here or in GitHub Releases)
+*.exe
+*.tar.gz
+*.zip
+
+# No source code here — this repo is a public showcase only
+__pycache__/
+*.pyc
+.DS_Store
