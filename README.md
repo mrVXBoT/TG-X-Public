@@ -104,4 +104,4 @@ Yes — the app verifies its license online. A 48-hour offline grace period appl
 
 ## 📄 Legal
 
-TG-X is proprietary software. Redistribution, reselling, or cracking is prohibited. This project is not affiliated with or endorsed by Telegram.
+TG-X is proprietary software released under the [TG-X Software License Agreement](LICENSE). Redistribution, reselling, or cracking is prohibited. This project is not affiliated with or endorsed by Telegram.
